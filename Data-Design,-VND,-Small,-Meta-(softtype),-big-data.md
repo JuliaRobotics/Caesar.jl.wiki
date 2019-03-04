@@ -1,0 +1,1 @@
+Discussion here on which data will be supported and how, regarding performance and availability:
