@@ -22,6 +22,7 @@ _my thoughts to get us started_
 Is this copied to the local graphs for calculations? 
 * Vertex data
 * Softtype and its meta data
+    - Micro second timestamp, sensor timestamp used in calculations.
 * Small Data
 
 #### Level 3: Big Data, all data not stored in the graph itself. 
