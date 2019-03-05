@@ -1,1 +1,31 @@
 Discussion here on which data will be supported and how, regarding performance and availability:
+
+_my thoughts to get us started_
+### List of possibly important data
+#### Level 1: Should be quickly searchable over thousands of nodes, possibly returned in summary
+* Position, Orientation [MAP_est? Also other related such as Velocity etc.]
+    - get all poses close to coordinate [5, 3]
+* Type of MAP_est data [If 'MAP_est is just the numbers]
+    - Only needed to make sense of MAP_est data -eg. MAP_est = [2,4,0.1] type = [x,y,theta] or Pose2
+* Time - Timestamp of the pose [UTC Epoch]
+    - get all poses between time = [t1,t2]
+* Label [x1,x2,l1,etc.]
+    - get x1
+    - get x35 to x63
+    - get all poses that saw landmark l1
+* The 'tags' [RobotId, SessionId, Variable, Factor, Landmark, Pose, ...]
+    - get all Landmarks
+    - get all for session_xyz
+    - _maybe if it is not important enough to want it searchable it should not be a tag_
+* Naturally, all combinations of the above, eg. all the Poses close to time=t1 that 'saw' landmark l1 
+#### Level 2: Still in graph, quickly accessible for use in calculations
+Is this copied to the local graphs for calculations? 
+* Vertex data
+* Softtype and its meta data
+* Small Data
+
+#### Level 3: Big Data, all data not stored in the graph itself. 
+* Image
+* Depth Image
+* Point Clouds
+* etc.
