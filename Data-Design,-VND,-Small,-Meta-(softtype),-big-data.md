@@ -20,7 +20,7 @@ _my thoughts to get us started_
 * Naturally, all combinations of the above, eg. all the Poses close to time=t1 that 'saw' landmark l1 
 #### Level 2: Still in graph, quickly accessible for use in calculations
 Is this copied to the local graphs for calculations? 
-* Vertex data
+* `VariableNodeData`
 * Softtype and its meta data
     - Micro second timestamp, sensor timestamp used in calculations.
 * Small Data
