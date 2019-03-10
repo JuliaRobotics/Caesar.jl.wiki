@@ -7,7 +7,7 @@ _my thoughts to get us started_
     - get all poses close to coordinate [5, 3]
 * Type of MAP_est data [If 'MAP_est is just the numbers]
     - Only needed to make sense of MAP_est data -eg. MAP_est = [2,4,0.1] type = [x,y,theta] or Pose2
-* Time - Timestamp of the pose [UTC Epoch]
+* Time - Timestamp of the pose [UTC Epoch] (see [Caesar.jl#269](https://github.com/JuliaRobotics/Caesar.jl/issues/269))
     - get all poses between time = [t1,t2]
 * Label [x1,x2,l1,etc.]  (see [Caesar.jl#251](https://github.com/JuliaRobotics/Caesar.jl/issues/251#issuecomment-469543003))
     - get x1
@@ -17,7 +17,8 @@ _my thoughts to get us started_
     - get all Landmarks
     - get all for session_xyz
     - _maybe if it is not important enough to want it searchable it should not be a tag_
-* Naturally, all combinations of the above, eg. all the Poses close to time=t1 that 'saw' landmark l1 (see [Caesar.jl#269](https://github.com/JuliaRobotics/Caesar.jl/issues/269))
+* Naturally, all combinations of the above, eg. all the Poses close to time=t1 that 'saw' landmark l1.
+
 #### Level 2: Still in graph, quickly accessible for use in calculations
 Is this copied to the local graphs for calculations? 
 * `VariableNodeData`
