@@ -17,7 +17,7 @@ _my thoughts to get us started_
     - get all Landmarks
     - get all for session_xyz
     - _maybe if it is not important enough to want it searchable it should not be a tag_
-* Naturally, all combinations of the above, eg. all the Poses close to time=t1 that 'saw' landmark l1 (see JuliaRobotics/Caesar.jl#269)
+* Naturally, all combinations of the above, eg. all the Poses close to time=t1 that 'saw' landmark l1 (see [Caesar.jl#269](https://github.com/JuliaRobotics/Caesar.jl/issues/269))
 #### Level 2: Still in graph, quickly accessible for use in calculations
 Is this copied to the local graphs for calculations? 
 * `VariableNodeData`
