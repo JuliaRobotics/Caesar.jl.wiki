@@ -9,7 +9,7 @@ _my thoughts to get us started_
     - Only needed to make sense of MAP_est data -eg. MAP_est = [2,4,0.1] type = [x,y,theta] or Pose2
 * Time - Timestamp of the pose [UTC Epoch]
     - get all poses between time = [t1,t2]
-* Label [x1,x2,l1,etc.]
+* Label [x1,x2,l1,etc.]  (see [Caesar.jl#251](https://github.com/JuliaRobotics/Caesar.jl/issues/251#issuecomment-469543003))
     - get x1
     - get x35 to x63
     - get all poses that saw landmark l1
