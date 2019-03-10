@@ -21,9 +21,9 @@ _my thoughts to get us started_
 #### Level 2: Still in graph, quickly accessible for use in calculations
 Is this copied to the local graphs for calculations? 
 * `VariableNodeData`
-* Softtype and its meta data
+* `softtype` and its meta data
+* `smalldata`
     - Micro second timestamp, sensor timestamp used in calculations.
-* Small Data
 
 #### Level 3: Big Data, all data not stored in the graph itself. 
 Various MIME or basic types (see [Caesar.jl#274](https://github.com/JuliaRobotics/Caesar.jl/issues/274))
