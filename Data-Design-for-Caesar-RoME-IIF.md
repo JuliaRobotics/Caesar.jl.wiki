@@ -1,5 +1,7 @@
 Discussion here on which data will be supported and how, regarding performance and availability:
 
+> VND, Small, Meta (softtype), big data
+
 ### List of possibly important data
 #### Level 1: Should be quickly searchable over thousands of nodes, possibly returned in summary
 * Position, Orientation [MAP_est? Also other related such as Velocity etc.]
