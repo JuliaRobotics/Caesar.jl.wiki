@@ -26,6 +26,7 @@ Is this copied to the local graphs for calculations?
 * Small Data
 
 #### Level 3: Big Data, all data not stored in the graph itself. 
+Various MIME or basic types (see [Caesar.jl#274](https://github.com/JuliaRobotics/Caesar.jl/issues/274))
 * Image
 * Depth Image
 * Point Clouds
