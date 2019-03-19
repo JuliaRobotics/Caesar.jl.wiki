@@ -23,6 +23,7 @@ Discussion here on which data will be supported and how, regarding performance a
 #### Level 2: Still in graph, quickly accessible for use in calculations
 Is this copied to the local graphs for calculations? 
 * `VariableNodeData`
+    - Stores all values associated with inference
 * `softtype` and its meta data
     - Passed to user residual function for specialized computations there.
 * `smalldata`
