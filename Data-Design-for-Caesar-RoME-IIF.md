@@ -24,6 +24,7 @@ Discussion here on which data will be supported and how, regarding performance a
 Is this copied to the local graphs for calculations? 
 * `VariableNodeData`
 * `softtype` and its meta data
+    - Passed to user residual function for specialized computations there.
 * `smalldata`
     - Micro second timestamp, sensor timestamp used in calculations.
 
