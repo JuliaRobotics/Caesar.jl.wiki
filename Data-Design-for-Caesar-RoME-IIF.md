@@ -1,4 +1,4 @@
-Discussion here on which data will be supported and how, regarding performance and availability:
+Discussion here on which data will be supported and how, regarding performance and availability ([RoME.jl#61](https://github.com/JuliaRobotics/RoME.jl/issues/62)):
 
 > VND, Small, Meta (softtype), big data
 
