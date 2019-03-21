@@ -1,6 +1,6 @@
 This is the preliminary sequence for state management of federated solves:
 
-
+```json
 //INIT
 {
     "Id": "GUID",
@@ -24,6 +24,7 @@ This is the preliminary sequence for state management of federated solves:
         },
     ]
 }
+```
 
 //BUILDINGPRIMES
 {
