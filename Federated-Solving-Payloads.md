@@ -26,6 +26,7 @@ This is the preliminary sequence for state management of federated solves:
 }
 ```
 
+```json
 //BUILDINGPRIMES
 {
     "Id": "GUID",
@@ -46,8 +47,9 @@ This is the preliminary sequence for state management of federated solves:
         },
     ]
 }
+```
 
-
+```json
 //INDIVIDUALSOLVES
 {
     "Id": "GUID",
@@ -70,9 +72,12 @@ This is the preliminary sequence for state management of federated solves:
         },
     ]
 }
+```
+
 + Push individual solves
 
 // When individual solves complete, they each update status....
+```
 //INDIVIDUALSOLVES
 {
     "Id": "GUID",
@@ -93,7 +98,9 @@ This is the preliminary sequence for state management of federated solves:
         },
     ]
 }
+```
 
+```
 //If individual fails, then we need to trigger somehow
 {
     "Id": "GUID",
@@ -114,8 +121,10 @@ This is the preliminary sequence for state management of federated solves:
         },
     ]
 }
+```
 
 // All solved - propagate back to primes
+```
 {
     "Id": "GUID",
     "EnvironmentId": "",
@@ -135,8 +144,10 @@ This is the preliminary sequence for state management of federated solves:
         },
     ]
 }
+```
 
 // Complete
+```
 {
     "Id": "GUID",
     "EnvironmentId": "",
@@ -156,3 +167,4 @@ This is the preliminary sequence for state management of federated solves:
         },
     ]
 }
+```
