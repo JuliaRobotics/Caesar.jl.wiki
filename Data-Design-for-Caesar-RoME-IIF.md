@@ -42,4 +42,4 @@ Various MIME or basic types (see [Caesar.jl#274](https://github.com/JuliaRobotic
 
 ## Potentially Separate Config Parameters
 
-Currently undecided, and originally raised here ([JuliaRobotics/IncrementalInference.jl#143](https://github.com/JuliaRobotics/IncrementalInference.jl/issues/143))
+Currently undecided, and originally raised here ([IncrementalInference.jl#143](https://github.com/JuliaRobotics/IncrementalInference.jl/issues/143))
