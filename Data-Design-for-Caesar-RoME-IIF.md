@@ -40,6 +40,32 @@ Various MIME or basic types (see [Caesar.jl#274](https://github.com/JuliaRobotic
 * Point Clouds
 * etc.
 
+This looks like this in the code: https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/blob/master/src/entities/DFGVariable.jl#L83-L96
+
+Note the first-class citizens, and the abstraction of the solver data.
+
 ## Potentially Separate Config Parameters
 
 Currently undecided, and originally raised here ([IncrementalInference.jl#143](https://github.com/JuliaRobotics/IncrementalInference.jl/issues/143))
+
+## DFG usage 
+
+Note that for CloudGraphs DFG instances, we are going to make (userId, robotId, sessionId) required for a connection. So, user's will have to provide DB connection + scope of the instance (user, robot, session). This is needed to make sure the solver queries are efficient. 
+
+This will make multisession queries a special case, which must be addressed. Effectively, that means that we may need to make the functions more generic, but it won't change the data or affect efficiency, which is the current concern.
+
+E.g. of creating a CloudGraphs-based connection and working in the graph:
+```
+# Create connection
+cgDFG = CloudGraphsDFG("localhost", 7474, "neo4j", "test", #DB params
+    "testUser", "testRobot", "testSession", # user/robot/session
+    IncrementalInference.encodePackedType, # encoding/decoding
+    IncrementalInference.getpackedtype,
+    IncrementalInference.decodePackedType)
+
+# Now can find :x0
+exists(cgDFG, :x0)
+# Or add a node
+using RoME
+addVariable!(cgDFG, :x0, Pose2)
+```
