@@ -7,3 +7,11 @@ The wiki may be useful for summarizing and reviewing longer implicit discussions
 ```bash
 julia --project=docs/ docs/make.jl --local -O3
 ```
+
+# Debugging Functions
+
+```julia
+approxConv(fg,factor,var)
+sandboxCliqResolveStep(tree,var,step)
+spyCliqMat(cliq)
+```
