@@ -16,6 +16,12 @@ sandboxCliqResolveStep(tree,var,step)
 spyCliqMat(cliq)
 ```
 
+# Plotting functions
+```julia
+writeGraphPdf(fg; show, engine, filepath) - default show=true, engine=neato, filepath=/tmp/caesar/fg.pdf, viewer=evince
+drawTree(tree; show, filepath) - default show=false, filepath = /tmp/caesar/bt.pdf
+```
+
 # Bayes Tree Legend (from IIF)
 * Blank / white -- uninitialized,
 * Red -- CPU working on clique's Chapman-Kolmogorov inference (up or down),
