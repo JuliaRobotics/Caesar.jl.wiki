@@ -19,6 +19,7 @@ Discussion here on which data will be supported and how, regarding performance a
     - get all for session_xyz
     - _maybe if it is not important enough to want it searchable it should not be a tag_
 * Naturally, all combinations of the above, eg. all the Poses close to time=t1 that 'saw' landmark l1.
+* &#x1F534; Variable `softtype`,
 
 #### Level 2: Still in graph, quickly accessible for use in calculations
 Is this copied to the local graphs for calculations? 
@@ -69,6 +70,10 @@ addVariable!(cgDFG, :x0, Pose2)
 # Working Variable / Data Definition
 
 See [DistributedFactorGraphs.jl DFGVariable.jl](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/blob/master/src/entities/DFGVariable.jl)
+
+# Legend
+
+- &#x1F534; new field ('redlines')
 
 # References
 
