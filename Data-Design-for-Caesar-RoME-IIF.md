@@ -11,9 +11,10 @@ Discussion here on which data will be supported and how, regarding performance a
 Should be quickly searchable over thousands of nodes, ~~possibly returned in summary~~
 * ~~Position, Orientation [MAP_est? Also other related such as Velocity etc.]~~
     - ~~get all poses close to coordinate [5, 3]~~
-* Parametric Point Estimate (PPE) of data [If 'MAP_est is just the numbers]
+* Parametric Point Estimate (PPE) of data
     - Only needed to make sense of `max/mean/modefit/...` data -eg. `max = [2,4,0.1]` 
     - softype describes formnat,  `:Pose2` means `[x,y,theta]`
+    - ~~[If 'MAP_est is just the numbers]~~
 * Time - Timestamp of the pose [UTC Epoch] (see [Caesar.jl#269](https://github.com/JuliaRobotics/Caesar.jl/issues/269))
     - get all poses between time = [t1,t2]
 * Label [x1,x2,l1,etc.]  (see [Caesar.jl#251](https://github.com/JuliaRobotics/Caesar.jl/issues/251#issuecomment-469543003))
