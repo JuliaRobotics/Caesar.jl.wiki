@@ -24,8 +24,6 @@ See [DistributedFactorGraphs.jl DFGVariable.jl](https://github.com/JuliaRobotics
     - _maybe if it is not important enough to want it searchable it should not be a tag_
 * Naturally, all combinations of the above, eg. all the Poses close to time=t1 that 'saw' landmark l1.
 
-Also see: [PPE Design](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/147)
-
 #### Level 2: Still in graph, quickly accessible for use in calculations
 Is this copied to the local graphs for calculations? 
 * `VariableNodeData`
@@ -71,3 +69,7 @@ exists(cgDFG, :x0)
 using RoME
 addVariable!(cgDFG, :x0, Pose2)
 ```
+
+# References
+
+- [PPE design discussion, DFG issue 147](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/147)
