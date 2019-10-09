@@ -5,7 +5,7 @@ Discussion here on which data will be supported and how, regarding performance a
 ### List of Important Data
 #### Level 0 (aka skeleton): `SkeletonDFG[Variable/Factor]`
 
-- [Initial commit](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/commit/1e11bc05711901850b44b2198c9c7b1e3e799197).
+- &#x1F534; [Initial commit](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/commit/1e11bc05711901850b44b2198c9c7b1e3e799197).
 
 #### Level 1: `DFG[Variable/Factor]Summary`
 Should be quickly searchable over thousands of nodes, ~~possibly returned in summary~~
@@ -39,7 +39,7 @@ Still in graph, quickly accessible for use in calculations. Is this copied to th
 
 #### Level 3: `<: AbstractBigDataEntry`
 
-Working so far: https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/pull/131/files
+&#x1F534; Working so far: https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/pull/131/files
 
 Big Data, all data not stored in the graph itself.  Various MIME or basic types (see [Caesar.jl#274](https://github.com/JuliaRobotics/Caesar.jl/issues/274))
 * Image
