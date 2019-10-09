@@ -3,7 +3,12 @@ Discussion here on which data will be supported and how, regarding performance a
 > VND, Small, Meta (softtype), big data
 
 ### List of Important Data
-#### Level 1: Should be quickly searchable over thousands of nodes, possibly returned in summary
+#### Level 0 (aka skeleton): `SkeletonDFG[Variable/Factor]`
+
+- [Initial commit](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/commit/1e11bc05711901850b44b2198c9c7b1e3e799197).
+
+#### Level 1: `DFG[Variable/Factor]Summary`
+Should be quickly searchable over thousands of nodes, ~~possibly returned in summary~~
 * Position, Orientation [MAP_est? Also other related such as Velocity etc.]
     - get all poses close to coordinate [5, 3]
 * Type of MAP_est data [If 'MAP_est is just the numbers]
@@ -21,8 +26,10 @@ Discussion here on which data will be supported and how, regarding performance a
 * Naturally, all combinations of the above, eg. all the Poses close to time=t1 that 'saw' landmark l1.
 * &#x1F534; Variable `softtype`,
 
-#### Level 2: Still in graph, quickly accessible for use in calculations
-Is this copied to the local graphs for calculations? 
+#### Level 2: `DFG[Variable/Factor]`
+
+Still in graph, quickly accessible for use in calculations. Is this copied to the local (In Mememory) graphs for calculations as part of CSM.
+
 * `VariableNodeData`
     - Stores all values associated with inference
 * `softtype` and its meta data
@@ -30,8 +37,11 @@ Is this copied to the local graphs for calculations?
 * `smalldata`
     - Micro second timestamp, sensor timestamp used in calculations.
 
-#### Level 3: Big Data, all data not stored in the graph itself. 
-Various MIME or basic types (see [Caesar.jl#274](https://github.com/JuliaRobotics/Caesar.jl/issues/274))
+#### Level 3: `<: AbstractBigDataEntry`
+
+Working so far: https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/pull/131/files
+
+Big Data, all data not stored in the graph itself.  Various MIME or basic types (see [Caesar.jl#274](https://github.com/JuliaRobotics/Caesar.jl/issues/274))
 * Image
 * Depth Image
 * Point Clouds
