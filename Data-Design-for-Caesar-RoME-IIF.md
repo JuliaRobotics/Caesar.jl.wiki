@@ -2,10 +2,6 @@ Discussion here on which data will be supported and how, regarding performance a
 
 > VND, Small, Meta (softtype), big data
 
-### Working Variable / Data Definition
-
-See [DistributedFactorGraphs.jl DFGVariable.jl](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/blob/master/src/entities/DFGVariable.jl)
-
 ### List of Important Data
 #### Level 1: Should be quickly searchable over thousands of nodes, possibly returned in summary
 * Position, Orientation [MAP_est? Also other related such as Velocity etc.]
@@ -69,6 +65,10 @@ exists(cgDFG, :x0)
 using RoME
 addVariable!(cgDFG, :x0, Pose2)
 ```
+
+# Working Variable / Data Definition
+
+See [DistributedFactorGraphs.jl DFGVariable.jl](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/blob/master/src/entities/DFGVariable.jl)
 
 # References
 
