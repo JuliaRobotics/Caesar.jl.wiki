@@ -72,5 +72,6 @@ See [DistributedFactorGraphs.jl DFGVariable.jl](https://github.com/JuliaRobotics
 
 # References
 
-- [RoME.jl issue 61](https://github.com/JuliaRobotics/RoME.jl/issues/62):
+- [RoME.jl issue 61, factor residual functions should have access to variable node type metadata](https://github.com/JuliaRobotics/RoME.jl/issues/61):
+- [RoME.jl issue 62, variable nodes should allow easy metadata storage](https://github.com/JuliaRobotics/RoME.jl/issues/62):
 - [PPE design discussion, DFG issue 147](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/147)
