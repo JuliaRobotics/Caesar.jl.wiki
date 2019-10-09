@@ -10,7 +10,7 @@ Discussion here on which data will be supported and how, regarding performance a
 #### Level 1: `DFG[Variable/Factor]Summary`
 Should be quickly searchable over thousands of nodes, ~~possibly returned in summary~~
 * ~~Position, Orientation [MAP_est? Also other related such as Velocity etc.]~~
-    - ~get all poses close to coordinate [5, 3]~~
+    - ~~get all poses close to coordinate [5, 3]~~
 * Parametric Point Estimate (PPE) of data [If 'MAP_est is just the numbers]
     - Only needed to make sense of `max/mean/modefit/...` data -eg. `max = [2,4,0.1]` 
     - softype describes formnat,  `:Pose2` means `[x,y,theta]`
