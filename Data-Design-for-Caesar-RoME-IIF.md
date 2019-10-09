@@ -1,4 +1,4 @@
-Discussion here on which data will be supported and how, regarding performance and availability ([RoME.jl#61](https://github.com/JuliaRobotics/RoME.jl/issues/62)):
+Discussion here on which data will be supported and how, regarding performance and availability -- see reference discussions below.
 
 > VND, Small, Meta (softtype), big data
 
@@ -72,4 +72,5 @@ See [DistributedFactorGraphs.jl DFGVariable.jl](https://github.com/JuliaRobotics
 
 # References
 
+- [RoME.jl issue 61](https://github.com/JuliaRobotics/RoME.jl/issues/62):
 - [PPE design discussion, DFG issue 147](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/147)
