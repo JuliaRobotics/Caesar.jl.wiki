@@ -13,7 +13,7 @@ Should be quickly searchable over thousands of nodes, ~~possibly returned in sum
     - ~~get all poses close to coordinate [5, 3]~~
 * Parametric Point Estimate (PPE) of data
     - Only needed to make sense of `max/mean/modefit/...` data -eg. `max = [2,4,0.1]` 
-    - softype describes formnat,  `:Pose2` means `[x,y,theta]`
+    - softype describes format,  `:Pose2` means `[x,y,theta]`
     - ~~[If 'MAP_est is just the numbers]~~
 * Time - Timestamp of the pose [UTC Epoch] (see [Caesar.jl#269](https://github.com/JuliaRobotics/Caesar.jl/issues/269))
     - get all poses between time = [t1,t2]
