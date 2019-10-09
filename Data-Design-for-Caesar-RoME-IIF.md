@@ -9,8 +9,6 @@ Discussion here on which data will be supported and how, regarding performance a
 
 #### Level 1: `DFG[Variable/Factor]Summary`
 Should be quickly searchable over thousands of nodes, ~~possibly returned in summary~~
-* ~~Position, Orientation [MAP_est? Also other related such as Velocity etc.]~~
-    - ~~get all poses close to coordinate [5, 3]~~
 * Parametric Point Estimate (PPE) of data
     - Only needed to make sense of `max/mean/modefit/...` data -eg. `max = [2,4,0.1]` 
     - softype describes format,  `:Pose2` means `[x,y,theta]`
@@ -26,6 +24,8 @@ Should be quickly searchable over thousands of nodes, ~~possibly returned in sum
     - get all for session_xyz
     - _maybe if it is not important enough to want it searchable it should not be a tag_
 * &#x1F534; `softtype` name as `::Symbol`,
+* ~~Position, Orientation [MAP_est? Also other related such as Velocity etc.]~~
+    - ~~get all poses close to coordinate [5, 3]~~
 * Naturally, all combinations of the above, eg. all the Poses close to time=t1 that 'saw' landmark l1.
 
 #### Level 2: `DFG[Variable/Factor]`
