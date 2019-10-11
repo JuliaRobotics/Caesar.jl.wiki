@@ -2,6 +2,8 @@
 
 ## Pedro's example
 
+create & build catkin workspace with package containing service spec, source devel/setup.sh - if you then run julia, you should be able to @rosimport the custom types
+
 Put this in `~/catkin_ws/src/caesar_ros`
 
 - https://github.com/pvazteixeira/caesar_ros
@@ -26,6 +28,7 @@ using RobotOS
 
 rostypegen()
 
+using .caesar_ros.srv
 ```
 
-- create & build catkin workspace with package containing service spec, source devel/setup.sh - if you then run julia, you should be able to @rosimport the custom types
+- https://github.com/jdlangs/RobotOS.jl/blob/master/test/services.jl
