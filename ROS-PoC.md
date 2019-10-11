@@ -2,11 +2,14 @@
 
 ## Pedro's example
 
+Put this in `~/catkin_ws/src/caesar_ros`
+
 - https://github.com/pvazteixeira/caesar_ros
 
 ## Catkin and making
 
-- 
+- From `~/catkin_ws/` run `catkin_make`
+- `source devel/setup.bash`
 
 # Julia stuff
 
