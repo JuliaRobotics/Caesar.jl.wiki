@@ -1,5 +1,15 @@
 # First PyCall Based ROS Integration
 
+## Pedro's example
+
+- https://github.com/pvazteixeira/caesar_ros
+
+## Catkin and making
+
+- 
+
+# Julia stuff
+
 ```julia
 ]add RobotOS PyCall
 
