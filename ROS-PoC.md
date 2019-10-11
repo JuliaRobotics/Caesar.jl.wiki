@@ -1,4 +1,4 @@
-# First PyCall Based ROS Integration
+# First PyCall Based ROS Integration (RobotOS.jl)
 
 ## Pedro's example
 
