@@ -11,7 +11,7 @@ The current proof of concept for Caesar/ROS integration consists of a set of ROS
 Add the [`caesar_ros`](https://github.com/pvazteixeira/caesar_ros) to the catkin workspace of your choice.
 
 ```sh
-mkdir -p caesar_ws/src
+mkdir -p ~/caesar_ws/src
 cd src
 git clone https://github.com/pvazteixeira/caesar_ros
 ```
@@ -19,7 +19,7 @@ git clone https://github.com/pvazteixeira/caesar_ros
 Now build and configure your workspace
 
 ```sh
-cd ..
+cd ~/caesar_ws
 catkin_make
 source devel/setup.sh
 ```
