@@ -9,7 +9,7 @@ Discussion here on which data will be supported and how, regarding performance a
 
 #### Level 1: `DFG[Variable/Factor]Summary`
 Should be quickly searchable over thousands of nodes, ~~possibly returned in summary~~
-* Parametric Point Estimate (PPE) of data
+* Parametric Point Estimate (PPE) are convenience byproducts of data full marginal estimation:
     - Only needed to make sense of `max/mean/modefit/...` data -eg. `max = [2,4,0.1]` 
     - softype describes format,  `:Pose2` means `[x,y,theta]`
     - `Also please define the fields somehow (maybe in documentation), for example :max will be there and the name won't change to something else eg. :maximum` [DFG #158](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/pull/158).
