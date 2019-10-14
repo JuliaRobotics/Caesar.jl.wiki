@@ -12,6 +12,7 @@ Should be quickly searchable over thousands of nodes, ~~possibly returned in sum
 * Parametric Point Estimate (PPE) of data
     - Only needed to make sense of `max/mean/modefit/...` data -eg. `max = [2,4,0.1]` 
     - softype describes format,  `:Pose2` means `[x,y,theta]`
+    - `Also please define the fields somehow (maybe in documentation), for example :max will be there and the name won't change to something else eg. :maximum` [DFG #158](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/pull/158).
     - ~~[If 'MAP_est is just the numbers]~~
 * Time - Timestamp of the pose [UTC Epoch] (see [Caesar.jl#269](https://github.com/JuliaRobotics/Caesar.jl/issues/269))
     - get all poses between time = [t1,t2]
