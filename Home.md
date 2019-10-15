@@ -18,7 +18,7 @@ spyCliqMat(cliq)
 
 # Plotting functions
 ```julia
-writeGraphPdf(fg; show, engine, filepath) - default show=true, engine=neato, filepath=/tmp/caesar/fg.pdf, viewer=evince
+drawGraph(fg; show, engine, filepath) - default show=true, engine=neato, filepath=/tmp/caesar/fg.pdf, viewer=evince
 drawTree(tree; show, filepath) - default show=false, filepath = /tmp/caesar/bt.pdf
 ```
 
