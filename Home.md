@@ -5,7 +5,7 @@ The wiki may be useful for summarizing and reviewing longer implicit discussions
 # How To build Docs Locally
 
 ```bash
-julia -O3 --project=docs/ docs/make.jl --local
+julia -O3 --color=yes --project=docs/ docs/make.jl --local
 ```
 
 # Debugging Functions
