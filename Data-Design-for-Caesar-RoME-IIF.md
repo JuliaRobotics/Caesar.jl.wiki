@@ -4,7 +4,8 @@ Discussion here on which data will be supported and how, regarding performance a
 
 ### List of Important Data
 #### Level 0 (aka skeleton): `SkeletonDFG[Variable/Factor]`
-
+* Label
+* Tags
 - &#x1F534; [Initial commit](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/commit/1e11bc05711901850b44b2198c9c7b1e3e799197).
 
 #### Level 1: `DFG[Variable/Factor]Summary`
