@@ -2,6 +2,19 @@ Discussion here on which data will be supported and how, regarding performance a
 
 > VND, Small, Meta (softtype), big data
 
+**Note** reworking attempt with new tabulated approach, see original full details below.
+
+#### Variable
+|  |  |  | Level0 | Level1 | Level2 | Level3 | e.g. |
+|--|--|--|---------|----------|----------|---------|--|
+| summaryData |  | `VariableSummary`? |  | x |  |  |  |
+| `solverData` | `Dict` | `Var.NodeData{T}` |  |  | x | x |  `:default, :parallel_1, ...` |
+| `softtypename` |  | `String` |  | x |  |   |
+| PPE | `Dict` | `<:Abst.PPEst.` |  | x | x | x | `:default, :parallel_1, ...` |
+| `smallData` | `Dict` | `String` |  |  | x | x |  |
+| `bigData` | `Dict` | `<: B.D.Element` |  |  |  | x |  |
+| ... |  |  |  |  |  |  |
+
 ### List of Important Data
 #### Level 0 (aka skeleton): `SkeletonDFG[Variable/Factor]`
 * Label
