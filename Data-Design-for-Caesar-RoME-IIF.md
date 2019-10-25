@@ -108,3 +108,4 @@ See [DistributedFactorGraphs.jl DFGVariable.jl](https://github.com/JuliaRobotics
 - [RoME.jl issue 62, variable nodes should allow easy metadata storage](https://github.com/JuliaRobotics/RoME.jl/issues/62):
 - [DFG issue 147, PPE design discussion](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/147)
 - https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/134#issuecomment-539378906
+- https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/182#issuecomment-545983999 (and next comment too)
