@@ -13,6 +13,7 @@ Level2 as data which cannot be unpacked by Neo4j Cypher queries.  Level1 is only
 #### Variable
 |  |  |  | Level0 | Level1 | Level2 | Level3 | e.g. |
 |--|--|--|---------|----------|----------|---------|--|
+|  |  | `SkeletonDFGVariable` | x |  |  |  | `label`,`tags` |
 | summaryData |  | `VariableSummary`? |  | x |  |  |  |
 | `solverData` | `Dict` | `Var.NodeData{T}` |  |  | x | x |  `:default, :parallel_1, ...` |
 | `softtypename` |  | `String` |  | x |  |   |
