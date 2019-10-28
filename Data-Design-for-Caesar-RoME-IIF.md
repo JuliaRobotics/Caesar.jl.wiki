@@ -4,7 +4,7 @@ Discussion here on which data will be supported and how, regarding performance a
 
 ## What is Leveled data
 
-Level2 as data which cannot be unpacked by Neo4j Cypher queries.  Level1 is only allowed to exist as JSONable thing when serialized.  Level1 also contains derived products that are drawn from data in Level2 but promoted to Level1 to allow so-called foveation queries.  Level0 is a immutable skeleton, and Level3 contains full blown `bigData` elements.
+Level2 as data which cannot be unpacked by Neo4j Cypher queries.  Level1 is only allowed to exist as JSONable thing when serialized.  Level1 also contains derived products from some of Level2 elements to allow so-called foveation queries.  Level1 also corresponds to summary data in a graph which is starved of Level2 and Level3 data.  Level0 is a immutable skeleton containing even less than Level1; in contrast Level3 contains full blown `bigData` elements (but doesn't have to be all the bigData elements at once).
 
 ## Tabulated Summary
 
