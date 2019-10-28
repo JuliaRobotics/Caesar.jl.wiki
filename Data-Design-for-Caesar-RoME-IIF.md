@@ -16,7 +16,7 @@ Level2 as data which cannot be unpacked by Neo4j Cypher queries.  Level1 is only
 |  |  | `SkeletonDFGVariable` | x |  |  |  | `label`,`tags` |
 | summaryData |  | `VariableSummary`? |  | x |  |  |  |
 | `solverData` | `Dict` | `Var.NodeData{T}` |  |  | x | x |  `:default=>Var.ND(..), :parallel_1=>...` |
-| `softtypename` | &#x1F534 | `String` |  | x |  | MIGHT BE FIXED BY DFB 184 |
+| `softtypename` | &#x1F534 | `String` |  | x |  | MIGHT BE FIXED BY DFG 184 |
 | `estimateDict` | `Dict` | `<:Abst.PPEst.` |  | x | x | x | `:default=>MeanMaxPPE(..), :parallel_1=>...` |
 | `smallData` | `Dict` | `String` |  |  | x | x |  |
 | `bigData` | `Dict` | `<: B.D.Element` |  |  |  | x |  |
