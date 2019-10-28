@@ -17,7 +17,7 @@ Level2 as data which cannot be unpacked by Neo4j Cypher queries.  Level1 is only
 | summaryData |  | `VariableSummary`? |  | x |  |  |  |
 | `solverData` | `Dict` | `Var.NodeData{T}` |  |  | x | x |  `:default, :parallel_1, ...` |
 | `softtypename` |  | `String` |  | x |  |   |
-| PPE | `Dict` | `<:Abst.PPEst.` |  | x | x | x | `:default, :parallel_1, ...` |
+| `estimateDict` | `Dict` | `<:Abst.PPEst.` |  | x | x | x | `:default, :parallel_1, ...` |
 | `smallData` | `Dict` | `String` |  |  | x | x |  |
 | `bigData` | `Dict` | `<: B.D.Element` |  |  |  | x |  |
 | ... |  |  |  |  |  |  |
