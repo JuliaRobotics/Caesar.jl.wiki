@@ -18,6 +18,7 @@ Level2 as data which cannot be unpacked by Neo4j Cypher queries.  Level1 is only
 | `solverData` | `Dict` | `Var.NodeData{T}` |  |  | x | x |  `:default=>Var.ND(..), :parallel_1=>...` |
 | `softtypename` | TBD | `String` |  | x |  |  | MIGHT BE FIXED BY DFG 184 |
 | `estimateDict` | `Dict` | `<:Abst.PPEst.` |  | x | x | x | `:default=>MeanMaxPPE(..), :parallel_1=>...` |
+| `bigDataKeys` | `Dict` | `Vector{String}` or set | | x | x |x | `['Data1', 'Data2']` |
 | `smallData` | `Dict` | `String` |  |  | x | x |  |
 | `bigData` | `Dict` | `<: B.D.Element` |  |  |  | x |  |
 | ... |  |  |  |  |  |  |
