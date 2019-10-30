@@ -14,7 +14,7 @@ Level2 as data which cannot be unpacked by Neo4j Cypher queries.  Level1 is only
 |  |  |  | Level0 | Level1 | Level2 | Level3 | e.g. |
 |--|--|--|---------|----------|----------|---------|--|
 |  |  | `SkeletonDFGVariable` | x |  |  |  | `label`,`tags` |
-| summaryData |  | `VariableSummary`? |  | x |  |  |  |
+| summaryData |  | `DFGVariableSummary` |  | x |  |  |  |
 | `solverData` | `Dict` | `Var.NodeData{T}` |  |  | x | x |  `:default=>Var.ND(..), :parallel_1=>...` |
 | `softtypename` | TBD | `String` |  | x |  |  | MIGHT BE FIXED BY DFG 184 |
 | `estimateDict` | `Dict` | `<:Abst.PPEst.` |  | x | x | x | `:default=>MeanMaxPPE(..), :parallel_1=>...` |
@@ -22,6 +22,27 @@ Level2 as data which cannot be unpacked by Neo4j Cypher queries.  Level1 is only
 | `smallData` | `Dict` | `String` |  |  | x | x |  |
 | `bigData` | `Dict` | `<: B.D.Element` |  |  |  | x |  |
 | ... |  |  |  |  |  |  |
+
+### Draft Table attempt  
+|  |  |  | Julia Type | Graph DB | L0 | L1 | L2 | L3 | e.g. |
+|------------|---------------------|---------------------|-----------------------------------------|---------------------------|----|----|----|----|--------------------------------------------|
+| DFG | SkeletonDFGVariable |  | Struct |  | x |  |  |  |  |
+|  | DFGVariableSummary |  | Struct |  |  | x |  |  |  |
+|  | DFGVariable |  | Struct |  |  |  | x |  |  |
+|  |  | label | Symbol | Label (Indexed Property?) | x | x | x |  | x0,x1,l1 |
+|  |  | tags | Vector{Symbol} | Labels | x | x | x |  | VARIABLE, LANDMARK, POSE |
+|  |  | timestamp | DateTime | Indexed Property |  | x | x |  | Epoch timestamp |
+|  |  | estimateDict | Dict{Symbol, <: Abst.PPEst.} | Satellite Node |  | x | x |  | :default=>MeanMaxPPE(..), :parallel_1=>... |
+|  |  | softtypename | String | Indexed? |  | x |  |  | Pose2, Point3 |
+|  |  | solverDataDict | Dict{Symbol, Var.NodeData{T<:Softtype}} | JSON BLOB |  |  | x |  | :default=>Var.ND(..), :parallel_1=>... |
+|  |  | smallDataKeys? | Vector{Symbol} or Set{Symbol} | [String]? |  | ? |  |  | ['Data1', 'Data2'] |
+|  |  | - smallData | Dict{String, String} | JSON BLOB |  |  | x |  | "DataKey"=>"DataValue" |
+|  |  | bigDataKeys | Vector{Symbol} or Set{Symbol} | [String]? |  | ? |  |  | ['Data1', 'Data2'] |
+|  |  | - bigData | Dict{Symbol, AbstractBigDataEntry} | JSON BLOB |  | ? | x |  | key=>FileBigDataEntry(key, "FileName") |
+|  |  | - - bigData Payload | - | - |  |  |  | x | Data Blob |
+|  |  | ready | Int | Int |  |  | x |  |  |
+|  |  | backendset | Int | Int |  |  | x |  |  |
+| BigData DB |  |  |  |  |  |  |  | x |  |
 
 ### List of Important Data
 #### Level 0 (aka skeleton): `SkeletonDFG[Variable/Factor]`
