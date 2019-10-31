@@ -37,8 +37,8 @@ Level2 as data which cannot be unpacked by Neo4j Cypher queries.  Level1 is only
 |  |  | solverDataDict | Dict{Symbol, Var.NodeData{T<:Softtype}} | JSON BLOB |  |  | x |  | :default=>Var.ND(..), :parallel_1=>... |
 |  |  | smallDataKeys? | Vector{Symbol} or Set{Symbol} | [String]? |  | ? |  |  | ['Data1', 'Data2'] |
 |  |  | - smallData | Dict{String, String} | JSON BLOB |  |  | x |  | "DataKey"=>"DataValue" |
-|  |  | bigDataKeys | Vector{Symbol} or Set{Symbol} | [String]? |  | ? |  |  | ['Data1', 'Data2'] |
-|  |  | - bigData | Dict{Symbol, AbstractBigDataEntry} | JSON BLOB |  | ? | x |  | key=>FileBigDataEntry(key, "FileName") |
+|  |  | bigDataKeys | Vector{Symbol} or Set{Symbol} | [String]? |  | x |  |  | ['Data1', 'Data2'] |
+|  |  | - bigData | Dict{Symbol, AbstractBigDataEntry} | JSON BLOB |  |  | x |  | key=>FileBigDataEntry(key, "FileName") |
 |  |  | - - bigData Payload | - | - |  |  |  | x | Data Blob |
 |  |  | ready | Int | Int |  |  | x |  |  |
 |  |  | backendset | Int | Int |  |  | x |  |  |
