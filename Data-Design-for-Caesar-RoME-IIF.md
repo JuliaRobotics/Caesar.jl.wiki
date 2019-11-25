@@ -138,3 +138,4 @@ See [DistributedFactorGraphs.jl DFGVariable.jl](https://github.com/JuliaRobotics
 - [DFG issue 147, PPE design discussion](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/147)
 - https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/134#issuecomment-539378906
 - https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/182#issuecomment-545983999 (and next comment too)
+- [type stability discussion](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/211)
