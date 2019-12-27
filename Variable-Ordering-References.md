@@ -9,4 +9,8 @@
 - https://www.researchgate.net/profile/Siva_Rajamanickam/publication/220492578_Algorithm_887_CHOLMOD_Supernodal_Sparse_Cholesky_Factorization_and_UpdateDowndate/links/00b7d530aa3fb63b44000000/Algorithm-887-CHOLMOD-Supernodal-Sparse-Cholesky-Factorization-and-Update-Downdate.pdf
 - https://github.com/jluttine/suitesparse/blob/003319cab6429a61aed5b311f5957fce28ce06fd/CHOLMOD/Tcov/cctest.c#L135
 
+
+# Local References
+
+- JuliaRobotics/IncrementalInference.jl#464 : https://github.com/JuliaRobotics/IncrementalInference.jl/issues/464
 - CCOLAMD License: https://github.com/DrTimothyAldenDavis/SuiteSparse/blob/79f25b523ae0fd81abe1ffb0efd9005f2e6eef33/LICENSE.txt#L97
