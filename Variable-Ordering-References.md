@@ -1,4 +1,4 @@
-- RCM: https://discourse.julialang.org/t/implementing-cuthill-mckee/9268/16?u=dehann
+- Reverse Cuthill-McKee: https://discourse.julialang.org/t/implementing-cuthill-mckee/9268/16?u=dehann
   - https://arxiv.org/pdf/1610.08128v1.pdf
   - https://github.com/PetrKryslUCSD/FinEtools.jl/blob/c7f60d249f13de80b59011c2ea07be868348960a/src/MeshModificationModule.jl#L1123
 - https://graal.ens-lyon.fr/~jylexcel/CR09_papers/mindeg_george_liu2.pdf
