@@ -1,4 +1,7 @@
+- Sparse Matrix G.P.S. Bandwidth Reduction
+  - https://epubs.siam.org/doi/pdf/10.1137/0713023?casa_token=eIhNSP6pmLkAAAAA:Kg6x-HyhVDaa_cVeHuocKuIER6gx9-RirU-bbdCsDkuTBbjeAJAPCWZsIuZje66JDbFr6mqLyA
 - Reverse Cuthill-McKee: https://discourse.julialang.org/t/implementing-cuthill-mckee/9268/16
+  - http://ciprian-zavoianu.blogspot.com/2009/01/project-bandwidth-reduction.html
   - https://arxiv.org/pdf/1610.08128v1.pdf
   - https://github.com/PetrKryslUCSD/FinEtools.jl/blob/c7f60d249f13de80b59011c2ea07be868348960a/src/MeshModificationModule.jl#L1123
 - https://graal.ens-lyon.fr/~jylexcel/CR09_papers/mindeg_george_liu2.pdf
