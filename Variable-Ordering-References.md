@@ -18,10 +18,6 @@
 
 - CCOLAMD License: https://github.com/DrTimothyAldenDavis/SuiteSparse/blob/79f25b523ae0fd81abe1ffb0efd9005f2e6eef33/LICENSE.txt#L97
 
-# Discourse
-
-- https://discourse.julialang.org/t/implementing-cuthill-mckee/9268
-
 # Local References
 
 - JuliaRobotics/IncrementalInference.jl#464 : https://github.com/JuliaRobotics/IncrementalInference.jl/issues/464
