@@ -12,4 +12,4 @@ Line by line, or highlighted segments:
 ## Multiple Cursors
 
 - With mouse: `Alt + click`
-- with keyboard: `Ctrl + D`, but then also `Ctrl + u` to drop last, or `Ctrl + k`, `Ctrl + d` to move last cursor to next instance.
+- with keyboard: `Ctrl + d`, but then also `Ctrl + u` to drop last, or `Ctrl + k`, `Ctrl + d` to move last cursor to next instance.
