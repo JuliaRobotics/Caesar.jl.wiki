@@ -6,11 +6,13 @@
 
 ## Handy Shortcuts
 
-- Run highlighted segments `Ctrl + enter`,
+- Control Panel: `Ctrl` + `,`,
+- Keyboard shortcut panel, `Ctrl` + `k`, `Ctrl` + `s`,
+- Run highlighted segments `Ctrl` + `enter`,
 - Go to definition F12,
-- Multiple Cursors with mouse: `Alt + click`
-- Multiple Cursors with keyboard: `Ctrl + d`, but then also `Ctrl + u` to drop last, or `Ctrl + k`, `Ctrl + d` to move last cursor to next instance.
-- Go to previous: `Ctrl` + `Alt` + `-`, add `Shift` to reverse.
+- Multiple Cursors with mouse: `Alt` + `click`
+- Multiple Cursors with keyboard: `Ctrl + d`, but then also `Ctrl` + `u` to drop last, or `Ctrl` + `k`, `Ctrl` + `d` to move last cursor to next instance,
+- Go to previous: `Ctrl` + `Alt` + `-`,
 
 ## Enable inline results
 
