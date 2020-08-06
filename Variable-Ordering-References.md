@@ -5,6 +5,8 @@
   - http://ciprian-zavoianu.blogspot.com/2009/01/project-bandwidth-reduction.html
   - https://arxiv.org/pdf/1610.08128v1.pdf
   - https://github.com/PetrKryslUCSD/FinEtools.jl/blob/c7f60d249f13de80b59011c2ea07be868348960a/src/MeshModificationModule.jl#L1123
+  - https://github.com/JuliaGraphs/LightGraphs.jl/pull/1128/files
+  - https://github.com/pjabardo/Makhno.jl/blob/master/src/numbering.jl
 - https://graal.ens-lyon.fr/~jylexcel/CR09_papers/mindeg_george_liu2.pdf
 - https://www.researchgate.net/publication/2319722_An_Approximate_Minimum_Degree_Ordering_Algorithm/link/0a85e53b9a8373c499000000/download
 - https://dl.acm.org/doi/pdf/10.1145/1024074.1024081?casa_token=zk4hKWL2v9YAAAAA:H466bDtntDMV1vAhJEDuqf7_I_rnCFDtiJK2EiDv305iUWjsP00lFIN2A1V9skSte-PABPZvWuzI
