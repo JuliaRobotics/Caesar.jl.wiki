@@ -21,3 +21,7 @@
 ## Useful Extensions
 
 - gitlens
+
+## Useful Settings
+
+- Console scrollback buffer: https://stackoverflow.com/questions/39881395/visual-studio-code-scroll-back-buffer
