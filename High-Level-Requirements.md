@@ -1,4 +1,4 @@
-Copyright 2020 NavAbility, All rights reserved.
+
 
 # Formalizing Project Level Requirements
 
