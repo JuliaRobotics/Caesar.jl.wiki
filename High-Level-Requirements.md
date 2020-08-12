@@ -1,0 +1,37 @@
+# Formalizing Project Level Requirements
+
+- https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/535
+- https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/157#issuecomment-672813937
+- https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/264#issue-552973135
+- https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/590
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/793#issue-660607972
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/467
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/558#issuecomment-672817293
+- https://github.com/JuliaRobotics/IncrementalInference.jl/pull/273#issue-276427786
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/321#issue-456712286
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/338#issue-462812054 # should be a sub-bullet here somewhere
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/443#issue-526256697
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/364#issuecomment-529899343
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/459#issue-529964851
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/518#issue-545466369
+- https://github.com/JuliaRobotics/Caesar.jl/issues/527#issue-574164820
+- https://github.com/JuliaRobotics/Caesar.jl/issues/433#issue-527790188
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/229 # should be sub-bullet under tree init
+- https://github.com/JuliaRobotics/Caesar.jl/issues/227
+  - https://github.com/JuliaRobotics/Caesar.jl/issues/395#issue-506069860
+- https://github.com/JuliaRobotics/Caesar.jl/issues/278#issue-419596576
+- https://github.com/JuliaRobotics/Caesar.jl/issues/210
+- https://github.com/JuliaRobotics/Caesar.jl/issues/274#issue-419242832
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/248#issue-428326229
+  - https://github.com/JuliaRobotics/Caesar.jl/issues/141#issuecomment-405422791
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/237#issue-424046072
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/307
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/224#issue-411962043
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/214#issue-409531374
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/118#issue-342868429
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/165#issue-365003669
+- https://github.com/JuliaRobotics/RoME.jl/issues/244
+- allow partial factors (TBD issue)
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/783#issue-659285005
+
+Will cleanup and expand as time goes on.
