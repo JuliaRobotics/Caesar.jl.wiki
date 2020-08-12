@@ -1,3 +1,5 @@
+Copyright 2020 NavAbility, All rights reserved.
+
 # Formalizing Project Level Requirements
 
 - https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/535
