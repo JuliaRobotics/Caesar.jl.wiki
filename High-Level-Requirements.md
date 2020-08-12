@@ -33,5 +33,6 @@
 - https://github.com/JuliaRobotics/RoME.jl/issues/244
 - allow partial factors (TBD issue)
 - https://github.com/JuliaRobotics/IncrementalInference.jl/issues/783#issue-659285005
+- https://github.com/JuliaRobotics/RoME.jl/issues/62#issuecomment-464063851 # must find better format and placement
 
 Will cleanup and expand as time goes on.
