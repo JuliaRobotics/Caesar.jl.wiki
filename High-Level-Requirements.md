@@ -6,6 +6,7 @@
 - https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/157#issuecomment-672813937
 - https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/264#issue-552973135
 - https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/590
+- hihgly multithreaded and performant (TBD on which issue comments to link)
 - https://github.com/JuliaRobotics/IncrementalInference.jl/issues/793#issue-660607972
 - https://github.com/JuliaRobotics/IncrementalInference.jl/issues/467
 - https://github.com/JuliaRobotics/IncrementalInference.jl/issues/558#issuecomment-672817293
