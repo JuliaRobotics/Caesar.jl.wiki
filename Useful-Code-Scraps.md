@@ -7,6 +7,16 @@ https://github.com/GiovineItalia/Gadfly.jl/issues/288#issuecomment-462754808
 ```julia
 using TestImages
 img = testimage("mandrill")
+
+# convert image
+io = IOBuffer()
+pngSm = Stream(format"PNG", io)
+save(pngSm, img)
+pngBytes = take!(io)
+```
+
+Alternatively, ImageMagick/FileIO can work through files for lazy convert:
+```julia
 # Lazy convert to PNG 
 using FileIO
 save("/tmp/test.png", img)
