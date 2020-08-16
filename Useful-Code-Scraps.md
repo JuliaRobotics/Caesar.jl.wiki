@@ -4,7 +4,7 @@ https://github.com/GiovineItalia/Gadfly.jl/issues/288#issuecomment-462754808
 
 # Images and Bytes
 
-Converting a Julia image to PNG bytestream
+Converting a Julia image to PNG byte stream
 ```julia
 using TestImages
 img = testimage("mandrill")
