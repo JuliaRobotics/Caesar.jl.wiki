@@ -12,7 +12,7 @@ using ImageMagick, FileIO
 # convert image
 io = IOBuffer()
 pngSm = Stream(format"PNG", io)
-save(pngSm, img)  # think FileIO is required for this
+FileIO.save(pngSm, img)
 pngBytes = take!(io)
 ```
 
