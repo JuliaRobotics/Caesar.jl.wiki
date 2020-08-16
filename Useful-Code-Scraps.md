@@ -8,7 +8,7 @@ https://github.com/GiovineItalia/Gadfly.jl/issues/288#issuecomment-462754808
 using TestImages
 img = testimage("mandrill")
 
-using FileIO
+using ImageMagick, FileIO
 # convert image
 io = IOBuffer()
 pngSm = Stream(format"PNG", io)
