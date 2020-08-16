@@ -8,30 +8,33 @@ https://github.com/GiovineItalia/Gadfly.jl/issues/288#issuecomment-462754808
 using TestImages
 img = testimage("mandrill")
 
+using FileIO
 # convert image
 io = IOBuffer()
 pngSm = Stream(format"PNG", io)
-save(pngSm, img)
+save(pngSm, img)  # think FileIO is required for this
 pngBytes = take!(io)
+```
+
+The png can be converted back to bitmap (array) format:
+```julia
+rgb = ImageMagick.readblob(pngBytes);
+
+using ImageView
+imshow(rgb)
 ```
 
 Alternatively, ImageMagick/FileIO can work through files for lazy convert:
 ```julia
-# Lazy convert to PNG 
 using FileIO
+# Lazy convert to PNG 
 save("/tmp/test.png", img)
 
 # Lazy convert to bytes
-imgData = open(read, "/tmp/test.png")
+pngBytes = open(read, "/tmp/test.png")
 # alternative
-# imgData = Vector{UInt8}(undef, stat(f).size ÷ sizeof(UInt8))
+# pngBytes = Vector{UInt8}(undef, stat(f).size ÷ sizeof(UInt8))
 # fid = open("/tmp/something.png", "r")
-# read!(fid, imgData)
+# read!(fid, pngBytes)
 # close(fid)
-
-# Lazy convert of PNG to image Array
-rgb = ImageMagick.readblob(imgData);
-
-using ImageView
-imshow(rgb)
 ```
