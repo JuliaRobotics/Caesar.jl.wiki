@@ -39,3 +39,15 @@ pngBytes = open(read, "/tmp/test.png")
 # read!(fid, pngBytes)
 # close(fid)
 ```
+
+## Make Gadfly Movie Video
+
+```julia
+PL = [Gadfly.plot(y=randn(10), Geom.line) for i in 1:10];
+
+using ImageMagick, RoMEPlotting
+PLi = convert.(Matrix{RGB}, PL)
+
+using Images, Caesar
+writevideo("/tmp/test.avi", PLi)
+```
