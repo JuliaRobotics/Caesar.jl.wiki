@@ -40,7 +40,7 @@ pngBytes = open(read, "/tmp/test.png")
 # close(fid)
 ```
 
-## Make Gadfly Movie Video
+## Make Gadfly Plot Movie Video
 
 ```julia
 PL = [Gadfly.plot(y=randn(10), Geom.line) for i in 1:10];
