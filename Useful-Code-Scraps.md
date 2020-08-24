@@ -49,5 +49,5 @@ using ImageMagick, RoMEPlotting
 PLi = convert.(Matrix{RGB}, PL)
 
 using Images, Caesar
-writevideo("/tmp/test.avi", PLi)
+writevideo("/tmp/test.avi", PLi, fps=5)
 ```
