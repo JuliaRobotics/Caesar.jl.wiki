@@ -38,5 +38,7 @@
 - https://github.com/JuliaRobotics/IncrementalInference.jl/issues/783#issue-659285005
 - https://github.com/JuliaRobotics/RoME.jl/issues/62#issuecomment-464063851 # must find better format and placement
 - https://github.com/JuliaRobotics/RoME.jl/issues/35
+- DFGFactor is immutable
+  - https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/510
 
 Will cleanup and expand as time goes on.
