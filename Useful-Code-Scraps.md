@@ -1,4 +1,8 @@
-# Limit CSM steps
+# Debugging with CSM
+
+https://github.com/JuliaRobotics/IncrementalInference.jl/issues/443#
+
+## Limit CSM steps
 
 - `getSolverParams(fg).limititers=100`
 - `tree, smt, hist = solveTree!(fg, recordcliqs=ls(fg), limititercliqs=[(:x0=>2);])`
