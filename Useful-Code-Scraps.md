@@ -1,3 +1,8 @@
+# Limit CSM steps
+
+- `getSolverParams(fg).limititers=100`
+- `tree, smt, hist = solveTree!(fg, recordcliqs=[:x0;], limititercliqs=[(:x0=>2);])`
+
 # Plot image in Gadfly
 
 https://github.com/GiovineItalia/Gadfly.jl/issues/288#issuecomment-462754808
