@@ -1,3 +1,12 @@
+# Logging with `@debug`
+
+Hi, just thought this is handy enough to share (if you don't already know about it)
+You can turn debug messages on for only certain modules or files using the JULIA_DEBUG ENV variable, for example:
+```julia
+ENV["JULIA_DEBUG"] = DistributedFactorGraphs
+ENV["JULIA_DEBUG"] = :JunctionTree (edited) 
+```
+
 # Debugging with CSM
 
 https://github.com/JuliaRobotics/IncrementalInference.jl/issues/443#
