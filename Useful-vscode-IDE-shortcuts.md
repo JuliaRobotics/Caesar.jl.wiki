@@ -13,6 +13,7 @@
 - Multiple Cursors with mouse: `Alt` + `click`
 - Multiple Cursors with keyboard: `Ctrl` + `d`, but then also `Ctrl` + `u` to drop last, or `Ctrl` + `k`, `Ctrl` + `d` to move last cursor to next instance,
 - Go to previous: `Ctrl` + `Alt` + `-`,
+- Explorer sidebar `Ctrl + B`,
 
 ## Enable inline results
 
