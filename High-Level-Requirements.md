@@ -40,5 +40,6 @@
 - https://github.com/JuliaRobotics/RoME.jl/issues/35
 - DFGFactor is immutable
   - https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/510
+- One API for residual factors: https://github.com/JuliaRobotics/IncrementalInference.jl/issues/467#issuecomment-770261263
 
 Will cleanup and expand as time goes on.
