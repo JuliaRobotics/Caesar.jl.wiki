@@ -43,5 +43,6 @@ Copyright 2021, NavAbility,  All rights reserved.
 - One API for residual factors: https://github.com/JuliaRobotics/IncrementalInference.jl/issues/467#issuecomment-770261263
 - What Manifold data formats where: https://github.com/JuliaRobotics/RoME.jl/issues/465
 - Partial factor manifold definition: https://github.com/JuliaRobotics/RoME.jl/pull/495/files#r695912751 
+- Method for partial manifold definition not yet finalized, see https://github.com/JuliaRobotics/Caesar.jl#726
 
 Will cleanup and expand as time goes on.
