@@ -42,5 +42,6 @@ Copyright 2021, NavAbility,  All rights reserved.
   - https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/510
 - One API for residual factors: https://github.com/JuliaRobotics/IncrementalInference.jl/issues/467#issuecomment-770261263
 - What Manifold data formats where: https://github.com/JuliaRobotics/RoME.jl/issues/465
+- Partial factor manifold definition: https://github.com/JuliaRobotics/RoME.jl/pull/495/files#r695912751 
 
 Will cleanup and expand as time goes on.
