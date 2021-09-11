@@ -71,7 +71,7 @@ writevideo("/tmp/test.avi", PLi, fps=5)
 ```
 
 
-### Repeat, alternative
+### Gadfly plot to image
 
 ```julia
 using Cairo
