@@ -43,6 +43,7 @@ Copyright 2021, NavAbility,  All rights reserved.
 - One API for residual factors: https://github.com/JuliaRobotics/IncrementalInference.jl/issues/467#issuecomment-770261263
 - What Manifold data formats (coords / tangents / points): https://github.com/JuliaRobotics/RoME.jl/issues/465
   - Deconv requires `<:AbstractRelative` measurements to be tangents: https://github.com/JuliaRobotics/IncrementalInference.jl/pull/1380#issue-992398675
+  - Factors return tangent at p: https://github.com/JuliaRobotics/IncrementalInference.jl/pull/1292#issue-936927602
 - Partial factor manifold definition: https://github.com/JuliaRobotics/RoME.jl/pull/495/files#r695912751 
 - Method for partial manifold definition not yet finalized, see https://github.com/JuliaRobotics/Caesar.jl#726
 
