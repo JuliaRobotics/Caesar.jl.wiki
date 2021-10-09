@@ -56,4 +56,5 @@ ENV["PYTHON"]="/usr/bin/python2.7"
 ## See also
 
  - [Caesar.jl: issue #227](https://github.com/JuliaRobotics/Caesar.jl/issues/227)
+ - [Caesar.jl Docs ROS](https://juliarobotics.org/Caesar.jl/latest/examples/using_ros/)
  - [ROS service example in RobotOS](https://github.com/jdlangs/RobotOS.jl/blob/master/test/services.jl)
