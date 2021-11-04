@@ -43,6 +43,7 @@ Copyright 2021, NavAbility,  All rights reserved.
 - DFGFactor is immutable
   - https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/510
 - One API for residual factors: https://github.com/JuliaRobotics/IncrementalInference.jl/issues/467#issuecomment-770261263
+- Factors default to `.Z`: https://github.com/JuliaRobotics/IncrementalInference.jl/pull/1439#issuecomment-961107369
 - What Manifold data formats (coords / tangents / points): https://github.com/JuliaRobotics/RoME.jl/issues/465
   - Deconv requires `<:AbstractRelative` measurements to be tangents: https://github.com/JuliaRobotics/IncrementalInference.jl/pull/1380#issue-992398675
   - Factors return tangent at p: https://github.com/JuliaRobotics/IncrementalInference.jl/pull/1292#issue-936927602
