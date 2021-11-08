@@ -1,4 +1,4 @@
-(c) 2021 NavAbility, All rights reserved.
+Copyright 2021 NavAbility, All rights reserved.
 
 Discussion here on which data will be supported and how, regarding performance and availability -- see reference discussions below.
 
