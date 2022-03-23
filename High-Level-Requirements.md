@@ -1,4 +1,4 @@
-Copyright 2021, NavAbility,  All rights reserved.
+Copyright 2022, NavAbility,  All rights reserved.
 
 # Formalizing Project Level Requirements
 
@@ -51,5 +51,6 @@ Copyright 2021, NavAbility,  All rights reserved.
 - Factor design for Manifolds.jl integration: https://github.com/JuliaRobotics/RoME.jl/issues/465
   - Partial factor manifold definition: https://github.com/JuliaRobotics/RoME.jl/pull/495/files#r695912751 
   - Method for partial manifold definition not yet finalized, see https://github.com/JuliaRobotics/Caesar.jl#726
+- CalcFactor.cache design, in-place or in-line: https://github.com/JuliaRobotics/RoME.jl/pull/562#issuecomment-1076405636
 
 Will cleanup and expand as time goes on.
