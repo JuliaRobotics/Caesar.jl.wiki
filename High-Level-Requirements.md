@@ -52,5 +52,6 @@ Copyright 2022, NavAbility,  All rights reserved.
   - Partial factor manifold definition: https://github.com/JuliaRobotics/RoME.jl/pull/495/files#r695912751 
   - Method for partial manifold definition not yet finalized, see https://github.com/JuliaRobotics/Caesar.jl#726
 - CalcFactor.cache design, in-place or in-line: https://github.com/JuliaRobotics/RoME.jl/pull/562#issuecomment-1076405636
+- Standardized Partials: https://github.com/JuliaRobotics/IncrementalInference.jl/issues/1507#issuecomment-1081087381 
 
 Will cleanup and expand as time goes on.
