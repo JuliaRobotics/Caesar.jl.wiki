@@ -2,7 +2,7 @@ Copyright 2022, NavAbility,  All rights reserved.
 
 # Formalizing Project Level Requirements
 
-- https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/535
+- Avoid the Gaussian-only road: https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/535
 - https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/157#issuecomment-672813937
 - https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/264#issue-552973135
   - Exceptions:
