@@ -35,7 +35,7 @@ Copyright 2022, NavAbility,  All rights reserved.
 - https://github.com/JuliaRobotics/IncrementalInference.jl/issues/214#issue-409531374
 - https://github.com/JuliaRobotics/IncrementalInference.jl/issues/118#issue-342868429
 - https://github.com/JuliaRobotics/IncrementalInference.jl/issues/165#issue-365003669
-- https://github.com/JuliaRobotics/RoME.jl/issues/244
+- Integrate with Manifolds.jl https://github.com/JuliaRobotics/RoME.jl/issues/244
 - allow partial factors (TBD which issue comment to use)
 - https://github.com/JuliaRobotics/IncrementalInference.jl/issues/783#issue-659285005
 - https://github.com/JuliaRobotics/RoME.jl/issues/62#issuecomment-464063851 # must find better format and placement
