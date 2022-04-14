@@ -4,7 +4,7 @@ Copyright 2022, NavAbility,  All rights reserved.
 
 - Avoid the Gaussian-only road: https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/535
 - Avoid OO Polymorphic only patterns: https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/157#issuecomment-672813937
-- https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/264#issue-552973135
+- Signature cross feeding / symmetry: https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/264#issue-552973135
   - Exceptions:
   - https://github.com/JuliaRobotics/IncrementalInference.jl/issues/1424#issuecomment-945157845
 - https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/590
